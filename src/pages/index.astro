@@ -1,0 +1,97 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import changelog from '../data/changelog.json';
+
+const allReleases = (await getCollection('releases', ({ data }) => !data.draft))
+  .sort((a, b) => b.data.date.getTime() - a.data.date.getTime());
+
+const featuredReleases = allReleases.filter((r) => r.data.featured).slice(0, 2);
+const recentReleases = featuredReleases.length >= 2 ? featuredReleases : allReleases.slice(0, 2);
+const recentChangelog = changelog.slice(0, 8);
+
+const categoryLabels: Record<string, string> = {
+  feature: '新功能',
+  improvement: '体验优化',
+  fix: '稳定性',
+};
+
+function formatDate(date: Date): string {
+  return date.toISOString().slice(0, 10);
+}
+---
+
+<BaseLayout title="窈歌 AI · 产品更新日志与大版本发布">
+  <section class="hero">
+    <div class="hero-eyebrow">
+      <span class="hero-dot" aria-hidden="true"></span>
+      <span>最新里程碑：{allReleases[0]?.data.versionRange ?? 'v1.7.x'}</span>
+    </div>
+    <h1>记录每一次让长篇创作<br />更顺手的演进</h1>
+    <p>
+      这里是 <strong>窈歌 AI</strong> 的官方更新日志与大版本专题博客。我们只记录真正面向作者的体验改进、连载记忆能力升级与产品里程碑，过滤琐碎日常噪声，方便随时回顾与查阅。
+    </p>
+    <div class="hero-actions">
+      <a href="/releases/" class="btn-primary">浏览大版本专题</a>
+      <a href="/changelog/" class="btn-secondary">查看版本时间线</a>
+    </div>
+  </section>
+
+  <section class="section-block">
+    <div class="section-head">
+      <h2 class="section-title">精选大版本专题</h2>
+      <a href="/releases/" class="section-link">查看全部 {allReleases.length} 篇专题 →</a>
+    </div>
+    <div class="release-grid">
+      {recentReleases.map((post) => (
+        <a href={`/releases/${post.id}/`} class="release-card">
+          <div class="release-meta">
+            <span class="version-pill accent">{post.data.versionRange}</span>
+            <span>{formatDate(post.data.date)}</span>
+          </div>
+          <h3>{post.data.title}</h3>
+          <p>{post.data.summary}</p>
+          {post.data.highlights.length > 0 && (
+            <ul class="highlights-list">
+              {post.data.highlights.slice(0, 3).map((item) => (
+                <li>{item}</li>
+              ))}
+            </ul>
+          )}
+          <div class="tag-row">
+            {post.data.tags.map((tag) => (
+              <span class="tag-chip">#{tag}</span>
+            ))}
+          </div>
+        </a>
+      ))}
+    </div>
+  </section>
+
+  <section class="section-block">
+    <div class="section-head">
+      <h2 class="section-title">近期版本时间线</h2>
+      <a href="/changelog/" class="section-link">筛选全部 {changelog.length} 条记录 →</a>
+    </div>
+    <div class="timeline">
+      {recentChangelog.map((item) => (
+        <article class="timeline-item">
+          <div class="timeline-head">
+            <span class="version-pill">{item.version}</span>
+            <span class={`cat-badge cat-${item.category}`}>
+              {categoryLabels[item.category] ?? item.category}
+            </span>
+            <span class="timeline-date">{item.date}</span>
+          </div>
+          <h3>{item.title}</h3>
+          <p>{item.summary}</p>
+          {item.postSlug && (
+            <a href={`/releases/${item.postSlug}/`} class="timeline-more">
+              阅读对应大版本专题 →
+            </a>
+          )}
+        </article>
+      ))}
+    </div>
+  </section>
+</BaseLayout>

@@ -1,0 +1,49 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+
+const releases = (await getCollection('releases', ({ data }) => !data.draft))
+  .sort((a, b) => b.data.date.getTime() - a.data.date.getTime());
+
+function formatDate(date: Date): string {
+  return date.toISOString().slice(0, 10);
+}
+---
+
+<BaseLayout
+  title="大版本专题 · 窈歌 AI 更新日志"
+  description="窈歌 AI 按阶段整理的重大版本发布专题与核心能力解读。"
+>
+  <header class="page-header">
+    <h1>大版本专题</h1>
+    <p>按阶段整理产品演进脉络，深入介绍每一轮核心能力升级如何改善长篇连载与日常写作体验。</p>
+  </header>
+
+  <div class="release-stack">
+    {releases.map((post) => (
+      <a href={`/releases/${post.id}/`} class="release-card">
+        <div class="release-meta">
+          <span class:list={['version-pill', { accent: post.data.featured }]}>
+            {post.data.versionRange}
+          </span>
+          <span>{formatDate(post.data.date)}</span>
+          {post.data.featured && <span class="cat-badge cat-feature">精选</span>}
+        </div>
+        <h3>{post.data.title}</h3>
+        <p>{post.data.summary}</p>
+        {post.data.highlights.length > 0 && (
+          <ul class="highlights-list">
+            {post.data.highlights.map((item) => (
+              <li>{item}</li>
+            ))}
+          </ul>
+        )}
+        <div class="tag-row">
+          {post.data.tags.map((tag) => (
+            <span class="tag-chip">#{tag}</span>
+          ))}
+        </div>
+      </a>
+    ))}
+  </div>
+</BaseLayout>

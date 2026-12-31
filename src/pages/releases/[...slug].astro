@@ -1,0 +1,75 @@
+---
+import { getCollection, render } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+
+export async function getStaticPaths() {
+  const releases = (await getCollection('releases', ({ data }) => !data.draft))
+    .sort((a, b) => b.data.date.getTime() - a.data.date.getTime());
+
+  return releases.map((post, index) => ({
+    params: { slug: post.id },
+    props: {
+      post,
+      newerPost: index > 0 ? releases[index - 1] : null,
+      olderPost: index < releases.length - 1 ? releases[index + 1] : null,
+    },
+  }));
+}
+
+const { post, newerPost, olderPost } = Astro.props;
+const { Content } = await render(post);
+const formattedDate = post.data.date.toISOString().slice(0, 10);
+---
+
+<BaseLayout title={`${post.data.title} · 窈歌 AI 更新日志`} description={post.data.summary}>
+  <article class="article-shell">
+    <a href="/releases/" class="back-link">← 返回大版本专题</a>
+
+    <header class="article-header">
+      <div class="release-meta">
+        <span class="version-pill accent">{post.data.versionRange}</span>
+        <span>发布于 {formattedDate}</span>
+      </div>
+      <h1>{post.data.title}</h1>
+      <p class="article-summary">{post.data.summary}</p>
+      <div class="tag-row" style="margin-top: 14px;">
+        {post.data.tags.map((tag) => (
+          <span class="tag-chip">#{tag}</span>
+        ))}
+      </div>
+    </header>
+
+    {post.data.highlights.length > 0 && (
+      <section class="highlights-box" aria-label="核心亮点">
+        <h2>本次升级核心亮点</h2>
+        <ul>
+          {post.data.highlights.map((item) => (
+            <li>{item}</li>
+          ))}
+        </ul>
+      </section>
+    )}
+
+    <div class="prose">
+      <Content />
+    </div>
+
+    {(newerPost || olderPost) && (
+      <nav class="article-nav" aria-label="篇目导航">
+        {newerPost ? (
+          <a href={`/releases/${newerPost.id}/`} class="article-nav-card">
+            <span class="article-nav-label">← 较新专题</span>
+            <span class="article-nav-title">{newerPost.data.title}</span>
+          </a>
+        ) : <div />}
+
+        {olderPost ? (
+          <a href={`/releases/${olderPost.id}/`} class="article-nav-card next">
+            <span class="article-nav-label">更早专题 →</span>
+            <span class="article-nav-title">{olderPost.data.title}</span>
+          </a>
+        ) : <div />}
+      </nav>
+    )}
+  </article>
+</BaseLayout>
