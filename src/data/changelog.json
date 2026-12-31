@@ -3,80 +3,80 @@
     "version": "v1.7.323",
     "date": "2026-12-31",
     "category": "fix",
-    "title": "加固首章规划容错并上线首章一键开场切入建议",
-    "summary": "当上游规划环节偶发空输出或异常时自动切换为即时大纲继续生成正文，消除首章启动白屏报错；同步提供一键开场切入建议降低开书门槛。",
-    "postSlug": "2026-12-31-v1-7-323-engine-and-memory-state-machine"
+    "title": "开新书第一章更稳，新增一键开场切入建议",
+    "summary": "降低首章刚启动时偶发报错中断的概率，并提供一键开场切入建议，卡在第一段时点一下就能找到好用的开头。",
+    "postSlug": "2026-12-31-v1-7-323-deep-thinking-and-story-continuity"
   },
   {
     "version": "v1.7.322",
     "date": "2026-12-31",
     "category": "improvement",
-    "title": "分段生成节奏对齐、冷归档规则回滚与精修词法收口",
-    "summary": "三阶段分段生成按阶段合理分配定量目标；长连载进入冷归档后停用早期规则仍可实时回滚派生状态；整章与局部精修全面接入统一白话词法防护。",
-    "postSlug": "2026-12-31-v1-7-323-engine-and-memory-state-machine"
+    "title": "长章分段节奏更均衡，旧设定停用后立即生效",
+    "summary": "长章分段生成时各段篇幅与剧情更均匀；在档案里停用早年旧设定后下一章马上生效；精修时也更尊重你的用词偏好。",
+    "postSlug": "2026-12-31-v1-7-323-deep-thinking-and-story-continuity"
   },
   {
     "version": "v1.7.320",
     "date": "2026-12-31",
     "category": "fix",
-    "title": "强化在线契约不变量与历史存档词法清洗",
-    "summary": "统一在线语义规划与确定性编译器的多时段拆分与闭账规则；消除历史存档中的常见叠词冲突并完善状态台账的手动归档回滚体验。",
-    "postSlug": "2026-12-31-v1-7-323-engine-and-memory-state-machine"
+    "title": "复杂章节时间线更连贯，旧存档体验更顺畅",
+    "summary": "一章里跨多个时段时更容易按顺序写清楚；清理了旧存档里偶发的重复措辞，并改进了手动归档旧设定的体验。",
+    "postSlug": "2026-12-31-v1-7-323-deep-thinking-and-story-continuity"
   },
   {
     "version": "v1.7.319",
     "date": "2026-12-31",
     "category": "improvement",
-    "title": "免费点数与新手任务激励校准",
-    "summary": "新用户冷启动保持 130 点完整体验（注册 80 点 + 首章保存 50 点），新手任务精选为 6 项核心引导（合计 120 点）。",
+    "title": "新手体验点数与引导任务同步整理",
+    "summary": "新注册用户仍可获得 130 点完整体验额度（注册 80 点 + 首章保存 50 点），新手任务精选为 6 项核心引导（共 120 点）。",
     "postSlug": "2026-12-31-v1-7-318-unified-credits-and-polish-quota"
   },
   {
     "version": "v1.7.318",
     "date": "2026-12-31",
     "category": "feature",
-    "title": "正式启用分级计价与畅写卡每日 5 次深度推演免溢价",
-    "summary": "短段续写与自由对话降至 5 点/次，标准整章与按需抽卡 10 点/次，单次超长章与深度推演 15 点/次；活跃畅写卡每日附赠 5 次深度推演免溢价权益。",
+    "title": "上线按场景分级计价，畅写卡每日附赠 5 次深度推演",
+    "summary": "短段续写与自由对话 5 点/次，标准整章与抽卡 10 点/次，超长章与深度推演 15 点/次；畅写卡每天可免费升级 5 次深度推演。",
     "postSlug": "2026-12-31-v1-7-318-unified-credits-and-polish-quota"
   },
   {
     "version": "v1.7.317",
     "date": "2026-12-31",
     "category": "feature",
-    "title": "统一 1:10 积分账本并合并精修点钱包",
-    "summary": "原有余额与活跃畅写卡额度无损 ×10 等值升级，独立精修点正式并入主账户，账单查看更直观。",
+    "title": "双钱包合并升级，余额 1:10 等值换算",
+    "summary": "原有余额与使用中的畅写卡额度无损 ×10 升级，独立精修点正式并入主账户，今后只看一个数字更省心。",
     "postSlug": "2026-12-31-v1-7-318-unified-credits-and-polish-quota"
   },
   {
     "version": "v1.7.316",
     "date": "2026-12-31",
     "category": "feature",
-    "title": "上线词法防护、单调时序场景契约与覆盖型状态台账",
-    "summary": "从底层机制消除预设与输出的用词矛盾、跨时段剧情塌缩以及重要物品与驻留地点的跨章串线问题。",
-    "postSlug": "2026-12-31-v1-7-323-engine-and-memory-state-machine"
+    "title": "长篇记忆与用词一致性全面加强",
+    "summary": "减少预设要求和成稿用词打架的情况，让跨时段剧情、人物位置和关键物品在几十章里都能记得更稳。",
+    "postSlug": "2026-12-31-v1-7-323-deep-thinking-and-story-continuity"
   },
   {
     "version": "v1.7.315",
     "date": "2026-12-31",
     "category": "improvement",
-    "title": "创作工坊入口收敛与单横幅优先级仲裁",
-    "summary": "清理同屏重复开关与提示冲突，同一时刻仅展示一条最高优先级引导横幅，并统一沉浸与专业模式的「保存第 X 章」文案。",
+    "title": "创作工坊清爽减负，提示横幅不再打架",
+    "summary": "清理同屏重复的开关和按钮，同一时间只留最关键的一条提示，并统一按钮文案为「保存第 X 章」。",
     "postSlug": "2026-12-30-v1-7-315-studio-cleanup-and-precision-editing"
   },
   {
     "version": "v1.7.313",
     "date": "2026-12-31",
     "category": "fix",
-    "title": "抽卡透传章节控制选项并优化分段续接速度",
-    "summary": "修复三选一抽卡未继承快捷控制与细纲直扩的问题，采纳候选稿后完整保留所选状态；分段生成后续段落自动优化思考等待耗时。",
+    "title": "三选一抽卡保留本章选项，分段续写等待更短",
+    "summary": "修复抽卡时没记住快捷控制与严格按纲设置的问题，选中候选稿后完整保留；长章后续段落生成更快。",
     "postSlug": "2026-12-30-v1-7-315-studio-cleanup-and-precision-editing"
   },
   {
     "version": "v1.7.312",
     "date": "2026-12-31",
     "category": "feature",
-    "title": "上线「随章打磨权」与自动校验静默修复",
-    "summary": "每新生成一章自动附赠 3 次整章 + 10 次局部/补丁免费打磨额度，跨零点不清零；检出硬性缺陷时优先尝试静默修复。",
+    "title": "上线每章专属免费打磨额度",
+    "summary": "每新写一章自动附赠 3 次整章 + 10 次局部免费打磨次数，跨零点不清零，改稿不再被日上限卡住。",
     "postSlug": "2026-12-31-v1-7-318-unified-credits-and-polish-quota"
   },
   {
@@ -84,119 +84,119 @@
     "date": "2026-12-31",
     "category": "feature",
     "title": "新增「深度推演」创作开关",
-    "summary": "面对多节点复杂细纲与跨章伏笔衔接时，可一键开启深度推演，动笔前先做更严谨的逻辑与结构拆解。",
-    "postSlug": "2026-12-31-v1-7-323-engine-and-memory-state-machine"
+    "summary": "写人物多、伏笔密的重头章时打开它，AI 会先理顺来龙去脉再落笔，不容易漏掉细纲要求。",
+    "postSlug": "2026-12-31-v1-7-323-deep-thinking-and-story-continuity"
   },
   {
     "version": "v1.7.309",
     "date": "2026-12-30",
     "category": "improvement",
-    "title": "引号与书名号掩码保护升级",
-    "summary": "词表替换、风格润色与规则解析默认跳过人物台词与书名专有名词，避免误伤对白口吻。",
+    "title": "润色和改词时默认保护人物台词与书名",
+    "summary": "引号里的对白、书名和专有名词不会轻易被误改，稳稳保留每个角色说话的口吻。",
     "postSlug": "2026-12-30-v1-7-315-studio-cleanup-and-precision-editing"
   },
   {
     "version": "v1.7.296",
     "date": "2026-12-30",
     "category": "improvement",
-    "title": "章节精修升级为三原语分层编辑代理",
-    "summary": "支持精准局部补丁修订并解耦编辑会话状态，大幅减少无关段落被连带改写的问题。",
+    "title": "局部精修更克制，想改哪句只改哪句",
+    "summary": "小范围修改时尽量只动你指出的段落，不会动不动就把整章好句子重写一遍。",
     "postSlug": "2026-12-30-v1-7-315-studio-cleanup-and-precision-editing"
   },
   {
     "version": "v1.7.282",
     "date": "2026-12-29",
     "category": "feature",
-    "title": "上线个人文风自学习闭环",
-    "summary": "结合参考样段与文体指纹沉淀个人语感偏好，使连载文风更贴合作者长期写作习惯。",
+    "title": "上线个人文风学习功能",
+    "summary": "贴上参考样段即可让 AI 学到你的句长节奏和行文味道，平时改稿习惯也能慢慢记住，且不同作品互不串味。",
     "postSlug": "2026-12-29-v1-7-284-style-learning-and-story-square"
   },
   {
     "version": "v1.7.276",
     "date": "2026-12-29",
     "category": "feature",
-    "title": "新增通用叙事与悬疑推理两套完整题材包",
-    "summary": "扩展多槽位题材模板与线索跟踪能力，服务更广泛的故事创作需求。",
+    "title": "新增「通用故事」与「悬疑推理」两套题材模板",
+    "summary": "补齐线索整理与节奏辅助能力，写更多类型的故事都能找到趁手的模板。",
     "postSlug": "2026-12-29-v1-7-284-style-learning-and-story-square"
   },
   {
     "version": "v1.7.273",
     "date": "2026-12-28",
     "category": "feature",
-    "title": "登录专属「作品广场」正式上线",
-    "summary": "支持作品冷启动发布展示、互动反馈、创作者激励与举报自动暂隐保护机制。",
+    "title": "登录专属「作品广场」正式开放",
+    "summary": "可以分享满意的故事片段、逛逛其他作者的新作并点赞留言，配套举报与保护机制维持友好氛围。",
     "postSlug": "2026-12-29-v1-7-284-style-learning-and-story-square"
   },
   {
     "version": "v1.7.260",
     "date": "2026-12-28",
     "category": "improvement",
-    "title": "合并统一「作品设定」抽屉与主题色重构",
-    "summary": "整合设定、设定集与连续性档案为统一侧滑/底部抽屉，优化阅读器层次与视觉舒适度。",
+    "title": "合并统一「作品设定」抽屉并优化阅读配色",
+    "summary": "把设定、设定集和故事档案收进同一个侧滑/底部抽屉，随手查阅更省力，久看更护眼。",
     "postSlug": "2026-12-28-v1-7-260-unified-drawer-and-mobile-resilience"
   },
   {
     "version": "v1.7.252",
     "date": "2026-12-27",
     "category": "fix",
-    "title": "移动端弱网断连恢复与繁体中文全链路完善",
-    "summary": "加强断连后的已完成稿件回填恢复能力，并补齐繁体中文全链路与非虚构体裁适配。",
+    "title": "手机弱网断线自动保稿，繁体中文体验更完整",
+    "summary": "断网重连或刷新后可自动找回已写出的正文段落；繁体中文菜单与正文创作同步补齐。",
     "postSlug": "2026-12-28-v1-7-260-unified-drawer-and-mobile-resilience"
   },
   {
     "version": "v1.7.238",
     "date": "2026-12-26",
     "category": "feature",
-    "title": "支持自动章名、手动编辑标题与 AI 标题推荐",
-    "summary": "自由创作模式下自动生成贴合内容的章节标题，同时支持随时编辑或重新推荐。",
+    "title": "章节标题自动起名，支持手改与重新推荐",
+    "summary": "自由创作模式下自动拟定贴合内容的章节名，不满意随时可以手动修改或再换一批备选。",
     "postSlug": "2026-12-28-v1-7-260-unified-drawer-and-mobile-resilience"
   },
   {
     "version": "v1.7.220",
     "date": "2026-12-26",
     "category": "feature",
-    "title": "非虚构独立体裁与工坊界面适配",
-    "summary": "支持指南、深度分析等非虚构写作形式，保持清晰的结构与独立提示词链路。",
+    "title": "新增「非虚构写作」模式",
+    "summary": "写教程、书评、长分析或经验总结时结构更清爽，不再莫名带出小说腔。",
     "postSlug": "2026-12-28-v1-7-260-unified-drawer-and-mobile-resilience"
   },
   {
     "version": "v1.7.188",
     "date": "2026-12-25",
     "category": "feature",
-    "title": "每 10 章阶段结卷卡与分卷规划闭环",
-    "summary": "提供阶段回顾与下一卷目标规划卡片，辅助作者更从容地掌控长篇节奏。",
+    "title": "每 10 章阶段小结与下一卷规划卡片",
+    "summary": "连载每推进 10 章提供阶段回顾与下一卷规划，帮你更从容地把握全书节奏。",
     "postSlug": "2026-12-25-v1-7-214-long-serial-memory-and-writing-pass"
   },
   {
     "version": "v1.7.184",
     "date": "2026-12-24",
     "category": "feature",
-    "title": "长篇阶段摘要压缩与冷记忆按需召回",
-    "summary": "将早期剧情压缩为高密度阶段摘要并归档细碎旧状态，呼应伏笔时精准按需召回。",
+    "title": "长篇前情自动整理，早年伏笔更好呼应",
+    "summary": "自动梳理前几十章的关键剧情并收好旧支线，后面再次提起早期伏笔时也能准确接上。",
     "postSlug": "2026-12-25-v1-7-214-long-serial-memory-and-writing-pass"
   },
   {
     "version": "v1.7.165",
     "date": "2026-12-24",
     "category": "feature",
-    "title": "上线作者可编辑的「连续性档案」",
-    "summary": "提供规则与记忆生命周期管理能力，作者可随时增改、暂停或归档故事设定。",
+    "title": "上线可自己修改的「连续性档案」",
+    "summary": "故事里的规矩、人物约定和状态一目了然，随时可以修改、暂停或标记完成。",
     "postSlug": "2026-12-25-v1-7-214-long-serial-memory-and-writing-pass"
   },
   {
     "version": "v1.7.153",
     "date": "2026-12-23",
     "category": "feature",
-    "title": "账号级角色库与工作台个人中心重构",
-    "summary": "支持跨作品复用角色设定卡片，大幅提升开新书与多开连载的效率。",
+    "title": "个人角色库上线，工作台与个人中心焕新",
+    "summary": "打磨好的角色卡可以跨作品直接复用，开新书和多开连载省心不少。",
     "postSlug": "2026-12-25-v1-7-214-long-serial-memory-and-writing-pass"
   },
   {
     "version": "v1.7.119",
     "date": "2026-12-21",
     "category": "feature",
-    "title": "上线「畅写卡」与限时额度体系",
-    "summary": "推出面向高频日更创作者的畅写卡方案，支持灵活激活与普通点数无缝接续。",
+    "title": "上线可自主激活的「畅写卡」",
+    "summary": "专为高频日更作者设计，买完自己选什么时候启用，用完还能无缝接回普通点数继续写。",
     "postSlug": "2026-12-25-v1-7-214-long-serial-memory-and-writing-pass"
   }
 ]

@@ -127,7 +127,8 @@ function main() {
     ...items.slice(0, 4).map((it) => `  - ${it.title}`),
     '---',
     '',
-    '以下内容由 `scripts/sync-releases.mjs` 自动采集并初步脱敏，请人工检查并补充面向用户的体验说明后再将 `draft` 改为 `false`：',
+    '以下内容由 `scripts/sync-releases.mjs` 自动采集并初步脱敏，请人工润色后再将 `draft` 改为 `false`：',
+    '（注：本站面向作者与读者，请将工程描述改写为直观的使用体验变化，不要保留底层实现细节）',
     '',
     ...items.map((it) => `## ${it.version} · ${it.title}\n\n${it.summary || '（请补充面向用户的说明）'}\n`),
   ];
