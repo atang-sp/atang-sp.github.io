@@ -1,5 +1,93 @@
 [
   {
+    "version": "v1.7.337",
+    "date": "2027-01-01",
+    "category": "fix",
+    "title": "长篇记忆提取更稳，减少长章整理中断",
+    "summary": "优化长章在记忆提取与盘点时的容错回退策略，减少内容较长时的截断与中断。",
+    "postSlug": "2027-01-01-v1-7-338-flagship-style-and-next-gen-memory"
+  },
+  {
+    "version": "v1.7.336",
+    "date": "2026-12-31",
+    "category": "feature",
+    "title": "新一代长篇记忆架构上线：防剧透隐藏、秘密防线与下章透视镜",
+    "summary": "支持对 AI 隐藏设定卡片、配置角色秘密与认知信息差、作者锁定状态，并提供零消耗下章透视镜与 Markdown 记忆导出。",
+    "postSlug": "2027-01-01-v1-7-338-flagship-style-and-next-gen-memory"
+  },
+  {
+    "version": "v1.7.335",
+    "date": "2026-12-31",
+    "category": "feature",
+    "title": "作品广场上线「官方示范」连载，支持一键用同款设定开写",
+    "summary": "新增官方示范徽章与首批 6 部置顶示范连载，点击「用同款设定开写」即可快速开启私密创作。",
+    "postSlug": "2027-01-01-v1-7-338-flagship-style-and-next-gen-memory"
+  },
+  {
+    "version": "v1.7.334",
+    "date": "2026-12-31",
+    "category": "fix",
+    "title": "集中修复阅读器、广场、对话与夜间模式 19 项体验细节",
+    "summary": "覆盖阅读、新建作品、账户、作品广场、自由对话与夜间配色等多处交互与显示问题。",
+    "postSlug": "2027-01-01-v1-7-338-flagship-style-and-next-gen-memory"
+  },
+  {
+    "version": "v1.7.332",
+    "date": "2026-12-31",
+    "category": "improvement",
+    "title": "定价与额度页清晰展示「大师文风」畅写卡体验权益",
+    "summary": "在定价与额度弹窗中直观展示畅写卡每日大师文风体验次数与相关说明，权益一目了然。",
+    "postSlug": "2027-01-01-v1-7-338-flagship-style-and-next-gen-memory"
+  },
+  {
+    "version": "v1.7.331",
+    "date": "2026-12-31",
+    "category": "fix",
+    "title": "浏览指南与隐私说明页完整保留登录状态",
+    "summary": "修复已登录用户访问指南、隐私政策与介绍页时顶部导航未保持登录态的问题。",
+    "postSlug": "2027-01-01-v1-7-338-flagship-style-and-next-gen-memory"
+  },
+  {
+    "version": "v1.7.329",
+    "date": "2026-12-31",
+    "category": "improvement",
+    "title": "强化私密创作承诺与未验证邮箱登录兜底体验",
+    "summary": "明确作品绝不自动外发并优化连载自主分享引导，同时改进缺额度提示与未验证邮箱登录流程。",
+    "postSlug": "2027-01-01-v1-7-338-flagship-style-and-next-gen-memory"
+  },
+  {
+    "version": "v1.7.328",
+    "date": "2026-12-31",
+    "category": "feature",
+    "title": "上线「大师文风」高阶创作档与文风样段锚定",
+    "summary": "支持粘贴 16–480 字喜爱样段锚定行文节奏与质感，畅写卡每日附赠低价体验，遇拒答自动全额退点。",
+    "postSlug": "2027-01-01-v1-7-338-flagship-style-and-next-gen-memory"
+  },
+  {
+    "version": "v1.7.326",
+    "date": "2026-12-31",
+    "category": "feature",
+    "title": "上线「3 分钟创作与省点指南」与新手书架引导优化",
+    "summary": "新增一站式新手指南与省点窍门，优化空书架与初次开写流程，上手更轻松。",
+    "postSlug": "2027-01-01-v1-7-338-flagship-style-and-next-gen-memory"
+  },
+  {
+    "version": "v1.7.325",
+    "date": "2026-12-31",
+    "category": "improvement",
+    "title": "首页升级五风味精选试读展示与计价速览",
+    "summary": "新增五种不同风味的样章试读片段与清晰计价速览，并同步打磨登录与新建作品页体验。",
+    "postSlug": "2027-01-01-v1-7-338-flagship-style-and-next-gen-memory"
+  },
+  {
+    "version": "v1.7.324",
+    "date": "2026-12-31",
+    "category": "fix",
+    "title": "提升长章分段精修与世界观提取稳定性",
+    "summary": "加固长章节分段精修与世界观信息提取容错，减少长篇写作过程中的偶发中断。",
+    "postSlug": "2027-01-01-v1-7-338-flagship-style-and-next-gen-memory"
+  },
+  {
     "version": "v1.7.323",
     "date": "2026-12-31",
     "category": "fix",

@@ -7,7 +7,7 @@ tags:
   - 积分体系
   - 畅写卡
   - 福利升级
-featured: true
+featured: false
 draft: false
 highlights:
   - 站内点数 1:10 等值升级，原精修点余额无损并入主账户
